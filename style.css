@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'poppins';
+}
+
+body{
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+        url(https://t3.ftcdn.net/jpg/02/98/20/18/360_F_298201821_e90YxH0f6FBwOvcKhynlwF8sNYxlCMsg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1.5rem 3rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+header ul li a{
+    text-decoration: none;
+    color: rgb(202, 191, 191);
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+header ul li a:hover{
+    color: white;
+}
+.btn{
+    padding: 0.6rem 1.4rem;
+    background-color: rgb(232, 185, 68);
+    border: none;
+    outline: none;
+    font-weight: 700;
+    font-size: large;
+    border-radius: 20px;
+    color: rgb(237, 235, 235);
+    transition: 0.3s ease-in-out;
+}
+.btn:hover{
+    transform: scale(1.04);
+}
+
+.active ul{
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    right: 0;
+    top: 0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 4rem 1rem;
+    border-bottom-left-radius: 2rem;
+}
+.active ul a{
+    color: white;
+}
+.active ul a:hover{
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+.icon{
+    width: 30px;
+    display: none;
+}
+section{
+padding: 6rem 8%;
+}
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+.container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 5rem;
+}
+.left-text h1{
+    font-size: 2.3rem;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+.left-text .btn{
+    margin-bottom: 3rem;
+}
+.category{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.category p{
+    position: relative;
+    top: 15px;
+    left: 5px;
+    font-weight: 600;
+}
+.cat-category{
+    background-color: white;
+    align-items: flex-start;
+    border-radius: 10px;
+    justify-content: center;
+    display: flex;
+    overflow: hidden;
+}
+.cat-category img{
+    align-items: center;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+}
+.dog-category{
+    background-color: white;
+    align-items: flex-start;
+    border-radius: 10px;
+    justify-content: center;
+    display: flex;
+    overflow: hidden;
+}
+.dog-category img{
+    align-items: center;
+    text-align: center;
+        height: 200px;
+    width: 200px;
+    object-fit: cover;
+    object-position: top;
+}
+.right-img img {
+    width: 100%;
+    height: auto;
+}
+.right-img {
+    max-width: 600px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; /* Stacks header items vertically */
+        padding: 1rem;
+    }
+
+    header ul {
+        gap: 1.5rem; /* Reduces space between nav links */
+        margin-top: 1rem;
+    }
+    header .btn{
+        display: none;
+    }
+    
+    section {
+        padding: 3rem 1rem; /* Reduces the side padding for smaller screens */
+    }
+
+    .home {
+        flex-direction: column; /* Stacks the left content and right image */
+        text-align: center;
+        margin-top: 6rem;
+    }
+    
+    .left-text {
+        text-align: center;
+    }
+
+    .left-text h1 {
+        font-size: 1.8rem; /* A smaller font size for mobile */
+    }
+    
+    .container {
+        flex-direction: column; /* Stacks the text and category divs */
+        gap: 2rem;
+    }
+
+    .right-img {
+        display: none;
+    }
+    .category{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:450px){
+    .icon{
+        display: block
+    }
+    .nav{
+        display: none;
+    }
+    .nav.active{
+        display: block;
+    }
+    header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row;
+        padding: 2rem;
+    }
+    .icon{
+        display: block;
+    }
+}
